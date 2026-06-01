@@ -1,0 +1,6 @@
+{
+  "name": "Manpower Payroll System",
+  "description": "Multi-client manpower payroll system with Excel-like timesheet grid, payroll computation, printable employee payslips, and client billing statements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
